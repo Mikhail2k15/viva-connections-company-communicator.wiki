@@ -4,4 +4,4 @@
 ![image](https://user-images.githubusercontent.com/11201670/186662468-fc622dd1-cdce-40fc-b195-26e17a239059.png)
 
 4. Add ACE into your Viva Connections Dashboard and provide the required settings
-
+![image](https://user-images.githubusercontent.com/11201670/186649190-f011a5bc-bb1f-4454-8525-4bcb68a47991.png)
